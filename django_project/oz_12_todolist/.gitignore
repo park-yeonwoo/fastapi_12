@@ -1,0 +1,10 @@
+chapter_02/
+├── config/                   # Django 프로젝트 폴더
+│   ├── __init__.py
+│   ├── asgi.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── manage.py                 # Django 관리 스크립트
+├── poetry.lock               # Poetry 잠금 파일
+├── pyproject.toml            # Poetry 프로젝트 설정 파일
