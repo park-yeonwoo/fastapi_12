@@ -1,10 +1,19 @@
-chapter_02/
-├── config/                   # Django 프로젝트 폴더
-│   ├── __init__.py
-│   ├── asgi.py
-│   ├── settings.py
-│   ├── urls.py
-│   └── wsgi.py
-├── manage.py                 # Django 관리 스크립트
-├── poetry.lock               # Poetry 잠금 파일
-├── pyproject.toml            # Poetry 프로젝트 설정 파일
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+ß
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# 기타 민감 정보
+*.env
+
+    ../chapter_2
