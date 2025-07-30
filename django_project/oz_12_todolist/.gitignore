@@ -16,4 +16,4 @@ env/
 # 기타 민감 정보
 *.env
 
-    ../chapter_2
+django_project/chapter_2/
