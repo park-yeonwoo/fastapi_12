@@ -1,8 +1,13 @@
+{% load static %}
+{% load static %}
+{% load static %}
+{# load static는 static가 쓰인 모든 곳에 첫 줄로 들어와있어야 함 #}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <title>Todo List</title>
+    <link href="{% static "css/bootstrap.css" %}" rel="stylesheet">
 </head>
 <body>
     <nav style="display: flex; justify-content: space-between">

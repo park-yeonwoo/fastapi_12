@@ -13,6 +13,6 @@ urlpatterns = [
     path('accounts/', include('django.contrib.auth.urls')),
     path('accounts/login/', user_views.login, name='login'),
     path('accounts/signup/', user_views.sign_up, name='signup'),
+    # CBV URL include
     path('cbv/', include('todo.urls')),
 ]
-
